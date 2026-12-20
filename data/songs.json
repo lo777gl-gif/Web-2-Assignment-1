@@ -1,0 +1,56 @@
+[
+  {
+    "id": "0472a4ae-f1f0-4873-abb7-31b10686a6e6",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "genre": "Rock",
+    "durationSec": 354,
+    "createdAt": "2026-12-19T19:00:54.698Z",
+    "updatedAt": "2026-12-19T19:00:54.698Z"
+  },
+  {
+    "id": "5fc833aa-6819-44ea-9bde-5bbf3d6b79a1",
+    "title": "Another One Bites the Dust",
+    "artist": "Queen",
+    "genre": "Rock",
+    "durationSec": 215,
+    "createdAt": "2026-12-19T19:00:54.698Z",
+    "updatedAt": "2026-12-19T19:00:54.698Z"
+  },
+  {
+    "id": "dce5edcc-ed34-4639-91d7-33892cc93599",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Pop",
+    "durationSec": 200,
+    "createdAt": "2026-12-19T19:00:54.698Z",
+    "updatedAt": "2026-12-19T19:00:54.698Z"
+  },
+  {
+    "id": "88c4922a-d211-4e9c-956e-6985405e8fb1",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "genre": "Grunge",
+    "durationSec": 301,
+    "createdAt": "2026-12-19T19:00:54.698Z",
+    "updatedAt": "2026-12-19T19:00:54.698Z"
+  },
+  {
+    "id": "5d229326-ceaf-4ae5-a8a0-e80a545e426c",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "durationSec": 234,
+    "createdAt": "2026-12-19T19:00:54.698Z",
+    "updatedAt": "2026-12-19T19:00:54.698Z"
+  },
+  {
+    "id": "f3309592-41ea-441f-bd68-b0fb5881a666",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "genre": "Pop",
+    "durationSec": 294,
+    "createdAt": "2026-12-19T19:00:54.698Z",
+    "updatedAt": "2026-12-19T19:00:54.698Z"
+  }
+]
